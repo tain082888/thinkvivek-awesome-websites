@@ -215,6 +215,10 @@ Omni Calculator solves 2746 problems anywhere from finance and business to healt
 
 https://www.omnicalculator.com/
 
+China-localized online calculators for mortgage, income tax, take-home salary, auto purchase cost, compound interest, BMI, body fat and more.
+
+https://jsq3000.com/
+
 
 Comprehensive database of the world’s most wondrous places and foods
 
@@ -237,7 +241,6 @@ https://waitbutwhy.com/
 
 Visualize Json into interactive graphs
 https://jsoncrack.com/
-
 
 
 
